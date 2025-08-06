@@ -1,2 +1,1 @@
-# YOLO
-Model training for custom object detection
+# YOLO-v8-Object-Detection
